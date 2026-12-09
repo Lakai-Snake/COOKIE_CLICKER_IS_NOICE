@@ -1,12 +1,32 @@
 h2 {
-   text-align: right ;
+   text-align: left ;
    margin:0;
 }
 
 body{
-    background-color:lightskyblue;
+    background-color:#87cefa;
 }
 #maincontainer{
     display: inline-block;
 
+}
+
+#flower{
+    height: 300px;
+    width: 300px;
+}
+
+#red,#green, #blue{
+    height: 30px;
+    width: 70px;
+}
+
+#random{
+    height: 30px;
+    width: 90px;
+}
+
+#gradient{
+    height: 30px;
+    width: 250px;
 }

@@ -4,11 +4,16 @@ h2 {
 }
 
 body{
-    background-color:#87cefa;
+   
 }
 #maincontainer{
-    display: inline-block;
+    display: grid;
+    grid-template-columns: auto auto;
 
+}
+
+#rightcontainer,h2{
+    text-align: right;
 }
 
 #flower{

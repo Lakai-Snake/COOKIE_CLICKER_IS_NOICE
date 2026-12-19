@@ -1,14 +1,17 @@
 let cookiebutton= document.getElementById("clickMe")
 let cookiediv = document.getElementById ("cookie_display")
+let simple = document.getElementById("gradient")
 
 let cookies= 0;
 function displayCookies(){
-    cookiediv.innerHTML = "You got " + cookies + " cookies! (technically a rainbow flower but deal with it :P )"
+    cookiediv.innerHTML = "You got " + cookies + " cookies! (technically a rainbow flower but deal with it :P )";
+    
 }
 
 cookiebutton.addEventListener("click", function(){
     cookies += 1
-    displayCookies()
+    displayCookies();
+    
 })
 
 let colors=["#ff5c5c","#8df792","#8dd4f7","#f7e78d","white", "#c194e3", "#f5af5f"];
@@ -36,11 +39,27 @@ bbutton.addEventListener("click",function(){
 })
 
 
+// the random function returns a random number between 0-1//
+// the floor functions rounds down like my math teacher most of the time to the largest interger which is less than or equal to the nearest interger//
 
 
-let rg1=["#ff5c5c","#8df792","#8dd4f7","#f7e78d","white", "#c194e3", "#f5af5f"];
-let rg1b= Math.floor(Math.random()*rg1.length);
-let rg2 =["#ff5c5c","#8df792","#8dd4f7","#f7e78d","white", "#c194e3", "#f5af5f"];
-let rg2b= Math.floor(Math.random()*rg2.length);
-if (rg1b===rg2b){}
+// this is just the linear gradient function//
+
+    simple.addEventListener("click",function(){
+        if(cookies>=100){
+            let rg1=["#ff5c5c","#8df792","#8dd4f7","#f7e78d","white", "#c194e3", "#f5af5f"];
+            let rg1b= Math.floor(Math.random()*rg1.length);
+            let rg2 =["#ff5c5c","#8df792","#8dd4f7","#f7e78d","white", "#c194e3", "#f5af5f"];
+            let rg2b= Math.floor(Math.random()*rg2.length);
+            if (rg1b!==rg2b){
+                let firstclr = rg1[rg1b];
+                let secondclr = rg2[rg2b];
+                document.body.style.background= "linear-gradient(to right,"+firstclr+","+secondclr+")";
+                    cookies=cookies-100 ;
+                    displayCookies();    
+            }
+        }
+    })
+
+
 //FINISH THIS//

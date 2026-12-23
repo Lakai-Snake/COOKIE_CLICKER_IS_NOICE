@@ -59,7 +59,34 @@ bbutton.addEventListener("click",function(){
                     displayCookies();    
             }
         }
+        else{
+            alert("You don't have enough points, learn to count :P");
+        }
+    })
+//somthing else//
+let sound=new Audio("Clair de Lune.mp3");
+let audio=new Audio("MMS.mp3"); 
+let a=new Audio("ahhh.mp3"); 
+let sounds=[sound, audio, a];
+    ty.addEventListener("click", function(){
+        sound.currentTime=0;
+        sound.play();                        
     })
 
-
-//FINISH THIS//
+    ahh.addEventListener("click", function(){
+        audio.currentTime = 0;
+        audio.play();                        
+    })
+    h.addEventListener("click", function(){
+        a.currentTime=0;
+        a.play();                        
+    })
+    stop.addEventListener("click", function(){
+        for (let i=0; i< sounds.length;i++){
+            sounds[i].pause();
+            sounds[i].currentTime = 0;
+        }
+    })
+    //pause doesnt work//
+    
+//There are 3 pop up boxes, Alert, Comfirm,and Prompt//

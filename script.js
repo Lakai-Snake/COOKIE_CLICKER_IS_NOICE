@@ -25,7 +25,7 @@ document.body.style.backgroundColor= randomColor;
 
 let redbutton=document.getElementById("red");
 redbutton.addEventListener("click",function(){
-    document.body.style.backgroundColor= "#ff4545"
+    document.body.style.backgroundColor= "#ff5c5c"
 })
 
 let gbutton=document.getElementById("green");
@@ -68,20 +68,25 @@ let sound=new Audio("Clair de Lune.mp3");
 let audio=new Audio("MMS.mp3"); 
 let a=new Audio("ahhh.mp3"); 
 let sounds=[sound, audio, a];
-    ty.addEventListener("click", function(){
+//access html elements by id XD //
+let button1= document.getElementById("ty")
+let button2=document.getElementById("ahh")
+let button3=document.getElementById("h")
+let button4=document.getElementById("stop")
+    button1.addEventListener("click", function(){
         sound.currentTime=0;
         sound.play();                        
     })
 
-    ahh.addEventListener("click", function(){
+    button2.addEventListener("click", function(){
         audio.currentTime = 0;
         audio.play();                        
     })
-    h.addEventListener("click", function(){
+    button3.addEventListener("click", function(){
         a.currentTime=0;
         a.play();                        
     })
-    stop.addEventListener("click", function(){
+    button4.addEventListener("click", function(){
         for (let i=0; i< sounds.length;i++){
             sounds[i].pause();
             sounds[i].currentTime = 0;
